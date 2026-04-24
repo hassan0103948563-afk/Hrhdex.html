@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WhatsApp Support System</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(darkred, black);
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.section {
+  margin-top: 20px;
+  font-style: italic;
+}
+
+.box {
+  background: #222;
+  border: 2px solid red;
+  border-radius: 25px;
+  padding: 18px;
+  margin: 15px auto;
+  width: 85%;
+  max-width: 500px;
+  cursor: pointer;
+  box-shadow: 0 0 10px red;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: scale(1.03);
+}
+</style>
+</head>
+
+<body>
+
+<header>WHATSAPP SUPPORT SYSTEM</header>
+
+<div class="section">🚫 SP#M SECURITY REPORT</div>
+
+<div class="box" onclick="send('SP1')">SP#M 1</div>
+<div class="box" onclick="send('SP2')">SP#M 2</div>
+<div class="box" onclick="send('SP3')">SP#M 3</div>
+<div class="box" onclick="send('SP4')">SP#M 4</div>
+<div class="box" onclick="send('SP5')">SP#M 5</div>
+
+<div class="section">🔓 UNB#NNE APPEAL SYSTEM</div>
+
+<div class="box" onclick="send('UB1')">UNB#NNE 1</div>
+<div class="box" onclick="send('UB2')">UNB#NNE 2</div>
+<div class="box" onclick="send('UB3')">UNB#NNE 3</div>
+<div class="box" onclick="send('UB4')">UNB#NNE 4</div>
+<div class="box" onclick="send('UB5')">UNB#NNE 5</div>
+
+<script>
+function send(type) {
+
+let email = "support@whatsapp.com,accessibility@support.whatsapp.com";
+
+let subject = "";
+let body = "";
+
+/* ================= SP#M ================= */
+
+if (type === "SP1") {
+subject =
+"[URGENT SECURITY REVIEW REQUEST] Detailed Account Activity Investigation & Platform Integrity Check Required";
+
+body =
+"Dear WhatsApp Support Team 👋📱\n\n" +
+"We are submitting a formal and urgent request for a comprehensive security review of a potentially abnormal communication pattern detected on your platform 🚨\n\n" +
+"Account ID: +0000000000\n\n" +
+"This request is made strictly for platform safety assurance and abuse prevention purposes 🔐\n\n" +
+"We kindly ask for:\n" +
+"- Full message behavior analysis 📊\n" +
+"- Login activity verification 🔍\n" +
+"- Automated system flag review 🤖\n\n" +
+"This is NOT a complaint, but a preventive security audit request 🌍\n\n" +
+"Thank you for your continued efforts in maintaining global platform security 🙏✨";
+}
+
+if (type === "SP2") {
+subject =
+"[HIGH PRIORITY] WhatsApp Platform Integrity & Abuse Prevention Monitoring Request";
+
+body =
+"Hello WhatsApp Security Team 👋📱\n\n" +
+"We respectfully request an urgent investigation regarding unusual activity behavior detected on a user account ⚠️\n\n" +
+"Account Number: +0000000000\n\n" +
+"Please perform a full compliance verification check including messaging patterns, frequency, and system alerts 🔍\n\n" +
+"This action is necessary to ensure user safety and platform stability worldwide 🌍🔐\n\n" +
+"Thank you for your support 🙏✨";
+}
+
+if (type === "SP3") {
+subject =
+"[SYSTEM ALERT REVIEW REQUEST] Automated Behavior Detection Verification Needed";
+
+body =
+"Dear WhatsApp Team 👋\n\n" +
+"We request verification of possible automated or unusual messaging behavior detected by internal systems 🤖\n\n" +
+"Account: +0000000000\n\n" +
+"Please confirm whether any security flags or automated restrictions were applied 🔍\n\n" +
+"This review helps ensure fairness and accuracy in system enforcement ⚖️📊\n\n" +
+"Thank you 🙏";
+}
+
+if (type === "SP4") {
+subject =
+"[PLATFORM SAFETY REQUEST] Full Communication Integrity Analysis Needed";
+
+body =
+"Hello Support Team 👋📱\n\n" +
+"We are requesting a complete analysis of account communication integrity for safety validation purposes 🔐\n\n" +
+"Number: +0000000000\n\n" +
+"Please ensure no violation or abnormal usage pattern exists 📊\n\n" +
+"Your assistance is highly appreciated 🌍✨";
+}
+
+if (type === "SP5") {
+subject =
+"[GLOBAL SECURITY REVIEW] WhatsApp Account Behavior & Risk Assessment Request";
+
+body =
+"Dear WhatsApp Support 👋\n\n" +
+"We request a global-level security assessment for the following account ⚠️\n\n" +
+"Account ID: +0000000000\n\n" +
+"Please verify system logs, activity consistency, and compliance status 🔍\n\n" +
+"This ensures platform trust and user safety worldwide 🌍🔐\n\n" +
+"Thank you 🙏✨";
+}
+
+/* ================= UNB#NNE ================= */
+
+if (type === "UB1") {
+subject =
+"[URGENT APPEAL] Request for Immediate WhatsApp Account Restoration & Manual Review";
+
+body =
+"Hello WhatsApp Support Team 👋📱\n\n" +
+"I respectfully request an urgent manual review of my restricted account 🚨\n\n" +
+"Phone Number: +0000000000\n\n" +
+"This account is essential for personal and professional communication 💼📱\n\n" +
+"I confirm full compliance with WhatsApp Terms of Service ✅\n\n" +
+"I kindly ask for immediate restoration if no violation is found 🔓🙏";
+}
+
+if (type === "UB2") {
+subject =
+"[ACCOUNT RECOVERY REQUEST] Detailed Appeal for Suspension Review";
+
+body =
+"Dear WhatsApp Support 👋\n\n" +
+"I am requesting a full review of my account suspension decision 🔍\n\n" +
+"Account: +0000000000\n\n" +
+"I strongly believe this may be a false positive or system error ⚠️\n\n" +
+"Please restore access if no policy violation is detected 🙏📱";
+}
+
+if (type === "UB3") {
+subject =
+"[HIGH PRIORITY RESTORATION REQUEST] Urgent Account Reactivation Appeal";
+
+body =
+"WhatsApp Team 👋📱\n\n" +
+"I request urgent priority handling of my account recovery case 🚨\n\n" +
+"Number: +0000000000\n\n" +
+"This account is critical for daily communication and work 💼\n\n" +
+"Please perform manual verification and restore access 🔓🙏";
+}
+
+if (type === "UB4") {
+subject =
+"[MANUAL VERIFICATION REQUEST] WhatsApp Account Suspension Appeal";
+
+body =
+"Hello Support Team 👋\n\n" +
+"I kindly request a human review of my account status 🔍\n\n" +
+"Phone: +0000000000\n\n" +
+"I believe the restriction may be due to system misclassification ⚠️\n\n" +
+"Please review and restore if appropriate 🙏📱";
+}
+
+if (type === "UB5") {
+subject =
+"[FINAL APPEAL] WhatsApp Account Reactivation & Full Review Request";
+
+body =
+"Dear WhatsApp Support 👋📱\n\n" +
+"This is my final formal appeal for account restoration 🔓\n\n" +
+"Account: +0000000000\n\n" +
+"The restriction has significantly affected my communication and work 💼\n\n" +
+"I respectfully request final review and reinstatement if no violation exists 🙏🌍✨";
+}
+
+/* SEND */
+const mailto =
+"mailto:" + email +
+"?subject=" + encodeURIComponent(subject) +
+"&body=" + encodeURIComponent(body);
+
+window.open(mailto);
+
+}
+</script>
+
+</body>
+  </html>
